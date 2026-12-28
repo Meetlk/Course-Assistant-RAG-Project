@@ -1,8 +1,12 @@
-# Course-Assistant-RAG-Project
+# Course Study Assistant
 
 Ask a question about a full university course and get an answer drawn only from its lecture slides and videos, with a link to the exact moment in the lecture where the professor says it. It answers in English, Hindi or Gujarati.
 
-**Live demo:** _add the link here after deployment_
+**Live demo:** https://happiness-course-assistant.streamlit.app/
+
+<img width="925" height="730" alt="Screenshot 2026-12-28 at 7 08 26 PM" src="https://github.com/user-attachments/assets/8198d6e9-bb57-4c9a-a8d1-c63c5ad7128b" />
+<img width="914" height="457" alt="Screenshot 2026-12-28 at 7 09 16 PM" src="https://github.com/user-attachments/assets/b425d106-bbc8-4878-967b-b854e03811b0" />
+
 
 It is built on the NPTEL course *The Science of Happiness and Wellbeing* (IIT Kharagpur): 40 lectures, about 20 hours of video and 654 slides.
 
@@ -18,7 +22,7 @@ It is built on the NPTEL course *The Science of Happiness and Wellbeing* (IIT Kh
 1. **Chunking** (`build_chunks.py`). Each slide becomes one chunk (654). Each lecture's captions are cut into overlapping pieces of about 75 seconds (1,581), each remembering its lecture and start time.
 2. **Embeddings** (`embed_gemini.py`). Every chunk is converted to a 768-number vector with Google's `gemini-embedding-2`, saved in `embeddings_gemini.npy`.
 3. **Search** (`search.py`). The question is embedded the same way and compared with all 2,235 chunks; the 10 closest are kept.
-4. **Answer** (`ask.py`). Those 10 chunks are numbered and given to `gemini-3.5-flash-lite` with instructions to answer only from them, cite each fact by number, and refuse if the answer is not there.
+4. **Answer** (`ask.py`). Those 10 chunks are numbered and given to `gemini-3.5-flash-lite` with instructions to answer only from them, cite each fact by number, correct false assumptions, and refuse if the answer is not there.
 5. **Web page** (`app.py`). A Streamlit chat page shows the answer, the sources, and a video player that starts at the first cited moment.
 
 ## Evaluation
@@ -38,7 +42,7 @@ Each answer goes through three checks:
 2. **Citations.** A second model is given the answer and the full text of every source it cited, and checks that each cited statement is really there.
 3. **Video moment.** For video questions, the code checks that the answer cites the right lecture within two minutes of where the point is made.
 
-Result of the run on 26 December 2026:
+Latest run, 28 December 2026:
 
 | Check | Result |
 |---|---|
@@ -70,14 +74,15 @@ echo "GEMINI_API_KEY=your_key_here" > .env
 python -m streamlit run app.py
 ```
 
-A free Gemini API key from Google AI Studio is enough. `chunks.json` and `embeddings_gemini.npy` are included, so nothing needs to be rebuilt. The scripts in `scripts/` and the keyword and local-model options in `search.py` need `model2vec` and `rank-bm25` as well.
+A free Gemini API key from Google AI Studio is enough. `chunks.json` and `embeddings_gemini.npy` are included, so nothing needs to be rebuilt. The scripts in `scripts/` and the keyword and local-model options in `search.py` also need `model2vec` and `rank-bm25`.
 
 ## Limitations
 
 - It covers one course.
 - Questions are sent to Google's Gemini API, so do not type personal information into it.
 - On the free tier the demo can answer a few hundred questions a day; after that it shows a "try again later" message.
-- Slide sources are cited by week and page but the slide itself is not shown.
+- Slide sources are cited by week and page, but the slide itself is not shown.
+- The hosted demo goes to sleep when unused and takes a moment to wake up.
 
 ## Credits and licence
 
