@@ -1,0 +1,6 @@
+.env
+venv/
+embeddings.npy
+__pycache__/
+data/*.pdf
+.DS_Store

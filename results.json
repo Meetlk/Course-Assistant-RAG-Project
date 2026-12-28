@@ -1,0 +1,350 @@
+{
+  "does money make people happy?": {
+    "reply": "Based on the course materials, the relationship between money and happiness involves several factors:\n\n* **Impact on the poor:** Money may increase happiness and health for those who are poor [6, 7, 10]. \n* **Income and well-being:** People's life evaluations rise steadily with income [5]. Emotional well-being was found to level off at $75,000/year [5], though a 2021 study found little evidence of an income threshold where experienced and evaluative well-being diverged [1]. \n* **Stress for high earners:** Higher earners find happiness in the moment (emotions) and memory (their lives), but they also report more stress [1, 5, 8]. \n* **Chasing money:** Chasing money as a goal does not lead to happiness [1, 8]. This is because money has extrinsic value while happiness primarily depends on intrinsic value [6, 7].\n* **How money is spent:** Spending money on experiences—such as giving to others with no thought of a reward (altruism)—results in more happiness than spending it on tangible, material goods [6, 10].",
+    "cited": [
+      "Lecture 18 slides, Week 4 page 54",
+      "Lecture 18 slides, Week 4 page 59",
+      "Lecture 18 slides, Week 4 page 56",
+      "Lecture 18 video at 22:58",
+      "Lecture 18 video at 20:07",
+      "Lecture 18 video at 23:54"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED"
+  },
+  "what is mindfulness?": {
+    "reply": "Based on the course materials, mindfulness is defined as:\n\n* A specific subset of meditation that involves focusing on the present moment without evaluation, maintaining a non-judgmental and lucid awareness of bodily or mental phenomena [1, 8]. \n* Being fully present—both mentally and physically—in what you do and think, from waking to sleeping, rather than being forgetful or caught up in thoughts of the past and the future [2, 4, 5, 9]. This includes everyday activities such as thinking, eating, drinking, walking, cycling, playing, washing clothes or dishes, and taking a bath [4, 6, 7, 9, 10].\n* A practice associated with the Buddhist traditions of Zen, Vipassana, and Tibetan techniques [1, 8]. Etymologically linked to *sati* or *smriti*, it involves bare attention and awareness of things in relation to one another, which leads to correct views, self-knowledge, and wisdom [1, 8].\n* A source of happiness and groundedness that helps you appreciate things as they are, makes you more successful, and allows you to control anger, worry, anxiety, and stress [2, 4, 7].",
+    "cited": [
+      "Lecture 27 video at 6:54",
+      "Lecture 27 video at 30:34",
+      "Lecture 28 video at 14:59",
+      "Lecture 27 video at 31:06",
+      "Lecture 27 video at 31:40",
+      "Lecture 28 video at 24:04",
+      "Lecture 27 slides, Week 6 page 21",
+      "Lecture 28 video at 22:54",
+      "Lecture 28 video at 14:24"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED"
+  },
+  "what is happiness?": {
+    "reply": "Based on the course material, happiness can be defined and understood in several ways:\n\n* **Dictionary Definition:** According to the Merriam-Webster Dictionary, happiness is a state of well-being and contentment, a pleasurable or satisfying experience, or (obsolete) good fortune [1].\n* **Eminent Thinkers' Definitions:** \n  * Daniel Kahneman defines it as \"what I experience here and now\" [2], involving a moment-to-moment assessment [10].\n  * Ruut Venhooven defines it as an \"overall appreciation of one's life as-a-whole\" [2].\n  * Sonja Lyubomirsky defines it as \"the experience of joy, contentment, or positive well-being, combined with a sense that one's life is good, meaningful, and worthwhile\" [2].\n* **Temporal and Experiential Nature:** Happiness can be long-term or short-term, intense or less intense, and can originate in the body or the mind (such as through meditation) [4]. You can experience happiness as the sum of your entire life, or at specific moments and instances [4]. There can also be a hierarchy of happiness, where smaller happiness is given up for a greater one [4].\n* **Religious Perspectives:**\n  * **Islamic perspective:** It is not merely a temporary state of joy and delight, but a lifelong process aimed at eternal happiness, peace of mind, tranquility of the heart, contentment in this world, and everlasting bliss in the Hereafter [5].\n  * **Christian definition:** It is the most supreme, absolutely perfect, and complete happiness promised by Christ that exceeds human imagination and is incomprehensible to those living on earth [5].\n  * **Hindu definition:** Known as *Ānanda*, it signifies eternal bliss that accompanies the ending of the rebirth cycle [5].",
+    "cited": [
+      "Lecture 2 slides, Week 1 page 33",
+      "Lecture 2 slides, Week 1 page 34",
+      "Lecture 2 video at 21:10",
+      "Lecture 4 slides, Week 1 page 70",
+      "Lecture 2 video at 27:45"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED"
+  },
+  "What does PERMA stand for?": {
+    "reply": "PERMA is an acronym that stands for five important building blocks of well-being and happiness:\n\n* **P**ositive emotions – feeling good [1, 2]\n* **E**ngagement – being completely absorbed in activities [1, 2]\n* **R**elationships – being authentically connected to others [1, 2]\n* **M**eaning – purposeful existence [1, 2]\n* **A**chievement – a sense of accomplishment and success [1, 2]",
+    "cited": [
+      "Lecture 15 video at 4:08",
+      "Lecture 15 slides, Week 3 page 73"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED"
+  },
+  "What is learned helplessness?": {
+    "reply": "Based on the course materials, learned helplessness is defined as:\n\n* **Passive Resignation:** It is a passive resignation caused by repeated exposure to negative events that are perceived as unavoidable [1, 2]. \n* **Perceived Lack of Control:** Uncontrollable bad events lead to a perceived lack of control, making individuals feel like they have no way out and cannot change the course of negative events [1, 2, 4]. \n* **Belief about Failure:** Those who experience it believe that failure is inevitable and insurmountable, and they do not find enough energy to think positively [1, 2, 4].\n* **Nature of the Problem:** It is a response to failure rather than success, and it is considered a control problem rather than a competence problem [2, 5].",
+    "cited": [
+      "Lecture 19 video at 20:07",
+      "Lecture 19 slides, Week 4 page 72",
+      "Lecture 19 video at 20:58",
+      "Lecture 19 video at 23:38"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED"
+  },
+  "Which brain cells are responsible for empathy?": {
+    "reply": "Mirror neurons are a specialized group of brain cells in the brain that are responsible for empathy [1, 2]. These cells enable people to mirror emotions, imitate others, and share another person's pain, fear, or joy [1, 3].",
+    "cited": [
+      "Lecture 11 slides, Week 3 page 7",
+      "Lecture 11 video at 12:32",
+      "Lecture 11 video at 13:12"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED"
+  },
+  "Why do people feel unhappy even when nothing is wrong?": {
+    "reply": "Based on the course materials, people may feel unhappy due to several reasons:\n\n* **Survival emotions and hard-wiring:** Our survival emotions are naturally \"unhappy,\" as unhappiness acts as a precondition for surviving difficult circumstances [3, 5]. Even though security, protection, and longevity have improved, organisms continue to behave in the same way, and we are hard-wired to focus more on unhappiness [3, 6, 7].\n* **Reasoning and belief systems:** The source of our unhappiness can stem from our reasoning processes and belief systems [1, 9]. \n* **Choice and belonging:** Some people choose to be unhappy because being happy makes them anxious, or they feel they should be unhappy because others are, or to belong to a particular group where everyone is unhappy [1].\n* **Comparison and lack of gratitude:** Comparing ourselves to others brings discontent, and a lack of gratitude causes us to focus on what we lack rather than our gains [2].\n* **Comfort zones and hedonic adaptation:** Getting stuck in a comfort zone prevents growth, and we tend to get used to a certain level of comfort and take it for granted [2, 3]. We also experience \"hedonic adaptation,\" where we adapt to positive things [5].\n* **Living in the past or future:** Anxious people live in the future, while depressed people live in the past, with 95% of daily thoughts being repeats [2].\n* **Hypothetical missed opportunities:** Many people believe that whatever opportunities they received in life were not fitting for them, or that they missed out on other better opportunities [4].",
+    "cited": [
+      "Lecture 8 video at 22:01",
+      "Lecture 7 slides, Week 2 page 25",
+      "Lecture 5 video at 10:48",
+      "Lecture 8 video at 14:21",
+      "Lecture 5 slides, Week 1 page 83",
+      "Lecture 8 video at 20:33",
+      "Lecture 8 slides, Week 2 page 35",
+      "Lecture 8 video at 21:11"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED"
+  },
+  "How does Buddhism view happiness?": {
+    "reply": "According to Buddhism, happiness and sorrow are our own responsibility and are completely within our control; if we train our minds properly, happiness will be the result [2]. Buddhism's approach to happiness also involves the middle path, detachment, and indifference to pleasure and pain [5]. \n\nAdditionally, the Buddhist perspective notes that life is full of suffering and that desire is the cause of this suffering [5, 6]. Suffering can end through the cessation of desire by following the eightfold path [5, 6]. It also encompasses concepts like Nirvana and Sunyata, which go beyond the binaries of life and death, as well as happiness and sorrow [1, 6].",
+    "cited": [
+      "Lecture 4 video at 29:30",
+      "Lecture 4 slides, Week 1 page 71",
+      "Lecture 4 slides, Week 1 page 68",
+      "Lecture 4 video at 17:47"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED"
+  },
+  "What are transformative technologies?": {
+    "reply": "Based on the course material, transformative technologies are defined as:\n\n* Technologies and hardware- and software-based tools designed to facilitate mental health, emotional well-being, and enhanced human thriving [1, 2, 3].\n* Tools designed to enhance human psychological (or cognitive) well-being, cognitive function, and physical capabilities [1, 2]. \n* They can also be considered manipulative technologies because they have the ability to influence and manipulate behavior in significant ways, which can give rise to both positive and negative changes (though hopefully mostly positive) [1]. \n* Examples and aspects of transformative technologies include intelligent assistance, wearables, healthy space technologies, sleep and meditation tools, and app technology [2].",
+    "cited": [
+      "Lecture 38 video at 19:40",
+      "Lecture 38 slides, Week 8 page 49",
+      "Lecture 38 video at 18:55"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED"
+  },
+  "Why did humans evolve to feel happy?": {
+    "reply": "Based on the course material, humans evolved to feel happy for several reasons:\n\n* **Resource Building:** Happiness has a grand evolutionary purpose because the emotion broadens our intellectual, social, and physical resources [7, 9]. We draw upon these resources when threats or opportunities present themselves [9].\n* **Survival and Adaptation:** Happiness acts as a proximate goal (success) to help achieve adaptation [1]. Without happiness, we would not be motivated to garner the strength required to acquire the resources (such as intellectual, social, and physical resources) that are necessary for our survival [7].",
+    "cited": [
+      "Lecture 9 slides, Week 2 page 46",
+      "Lecture 9 video at 19:37",
+      "Lecture 9 slides, Week 2 page 48"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED"
+  },
+  "How many close friends does the average American have?": {
+    "reply": "Based on the course material, the average American has four close friends [2].",
+    "cited": [
+      "Lecture 17 slides, Week 4 page 35"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED"
+  },
+  "Where does the word meditation come from?": {
+    "reply": "The word meditation comes from the Latin word *meditatio*, which means to think, reflect, devise, or ponder [1, 2].",
+    "cited": [
+      "Lecture 27 video at 8:11",
+      "Lecture 27 slides, Week 6 page 22"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED"
+  },
+  "What is resilience?": {
+    "reply": "Based on the course materials, resilience is defined as:\n\n* A process of adapting well in the face of adversity, trauma, threat, or tragedy [1, 2]. \n* An ordinary \"magic\" rather than an extraordinary behavior [1, 2].\n* The ability to bounce back when we are not successful or happy [7]. \n* A quality where individuals either win or learn, and never truly lose [2]. Additionally, facing more adverse situations, trauma, threats, or tragedies helps make a person harder and more resilient [2].",
+    "cited": [
+      "Lecture 22 slides, Week 5 page 22",
+      "Lecture 22 video at 8:46",
+      "Lecture 22 video at 0:28"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED"
+  },
+  "What joke does the professor tell about a British civil servant and a man sleeping under a tree?": {
+    "reply": "Based on the course material, the professor shares a joke set in a colonial context in the coastal belt of Bengal and Orissa [1, 4]:\n\n* A British civil servant, while constructing a bridge on a pleasant warm morning, notices a young man sleeping under a tree while everyone else is working [1]. \n* The Britisher pokes the man and asks why he is sleeping, to which the man replies, \"I feel like sleeping that is why I am sleeping,\" and turns his back [1].\n* The civil servant pokes him again and tells him to get up and work [2]. When the man asks why he should work, the Britisher explains that working helps you earn money, buy a house, set up a family, and get married [2, 3].\n* The Britisher adds that this will make your life happy, beautiful, and enjoyable [3]. \n* The man scratches his head, looks at the Britisher with wonder, and replies that he is *already* doing exactly that—enjoying himself right now [3]. \n\nThe professor shares this anecdote to highlight the difference between happiness and success [3].",
+    "cited": [
+      "Lecture 1 video at 2:32",
+      "Lecture 1 video at 3:21",
+      "Lecture 1 video at 3:56",
+      "Lecture 1 video at 1:51"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED",
+    "video_moment_cited": true
+  },
+  "What happened in Martin Seligman's experiment with dogs?": {
+    "reply": "In Martin Seligman's experiment with dogs conducted in the 1970s:\n\n* In the first phase of the experiment, dogs were given inescapable electric shocks every time they stepped into a grid [1]. \n* In the second phase, a barrier was placed between the electric grids, and if a dog crossed to the other side and pushed a knob, it would not receive an electric shock [1, 2].\n* A majority—specifically two-thirds of the dogs—did not even try to go to the other side, as they believed they were helpless and would get shocked anyway [1, 3]. \n* However, 30% (one-third) of the dogs crossed to the other side, pressed the knob, and successfully avoided the electric shock [2, 3]. \n* The dogs that did not try are referred to as \"learned helpless,\" while the dogs that made attempts and succeeded are called \"learned optimists\" [2].",
+    "cited": [
+      "Lecture 19 video at 21:45",
+      "Lecture 19 video at 23:38",
+      "Lecture 19 video at 22:44"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED",
+    "video_moment_cited": true
+  },
+  "How did a question about footballers help reduce cigarette litter in the UK?": {
+    "reply": "In the UK, boxes were set up asking people to vote on who is the better footballer: Ronaldo or Messi [1]. Instead of throwing their cigarette butts on the road or in a dustbin, people could \"vote with their butt\" by placing it inside the box corresponding to their choice [2]. This nudge successfully guided people's behavior toward the common good without forcing them, reducing unclean littering behavior by over 70 percent [2].",
+    "cited": [
+      "Lecture 33 video at 15:39",
+      "Lecture 33 video at 16:14"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED",
+    "video_moment_cited": true
+  },
+  "According to the professor, when does the brain release dopamine?": {
+    "reply": "According to the professor, the brain releases dopamine whenever you are pleasantly surprised [1]. For instance, eating a chocolate that you are already aware of may not release dopamine unless you are pleasantly surprised by it [1].",
+    "cited": [
+      "Lecture 9 video at 25:09"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED",
+    "video_moment_cited": true
+  },
+  "What does Nagasena ask the king about his chariot, and how does he answer it?": {
+    "reply": "Based on the course material, Nagasena asks the king about his chariot by questioning the various parts that make it up, asking whether the horses are the chariot, if the flag or flag post is the chariot, if the seat he sat on is the chariot, or if the wheels are the chariot, and asking what exactly he means when talking about the chariot [1]. \n\nNagasena then answers his own question by explaining that the aggregate of all these things and the causal-link among them is what is ascribed or named as a chariot [3].",
+    "cited": [
+      "Lecture 13 video at 9:46",
+      "Lecture 13 video at 10:27"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED",
+    "video_moment_cited": true
+  },
+  "What examples does the professor give to show that technology is neither good nor bad in itself?": {
+    "reply": "Based on the course material, the professor gives several examples to show that technology by itself is neither positive nor negative (ambivalent), but depends on how human beings use it:\n\n* **The Wheel:** While the wheel gave rise to mobility, it also led to chariots, wheeled vehicles, and wars [2].\n* **The Compass:** While the compass allowed people to explore the world, it also enabled the building of warships and navigation across seas to create violence in distant lands [2].\n* **The Printing Press:** While it allowed for the propagation of text and spiritual books and global communication, it also created the ability to spread propaganda and breed hatred [2].\n* **The Telephone / Mobile:** While they can be connected for good things, they can also be connected for bad things, such as bombing and terrorism [2, 3].\n* **Antibiotics:** While antibiotics do a lot of good, they have the potential—if misused—to develop resistance, fail to work, and cause diseases to spread [3].\n* **Automobiles:** Automated vehicles of any kind have played a significant role in wars [3].",
+    "cited": [
+      "Lecture 38 video at 7:15",
+      "Lecture 38 video at 8:11"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED",
+    "video_moment_cited": true
+  },
+  "Who is Arunima Sinha and why does the professor mention her?": {
+    "reply": "Arunima Sinha is an amputee (one of her legs is missing) who conquered Mount Everest and the highest peak in Antarctica [1, 2]. The professor mentions her as a great example of what resilience is all about [1, 2].",
+    "cited": [
+      "Lecture 22 video at 23:01",
+      "Lecture 22 video at 22:09"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED",
+    "video_moment_cited": true
+  },
+  "Which student projects based on nudging does the professor describe?": {
+    "reply": "Based on the course material, the professor describes two student projects that used the principles of nudge:\n\n1. **Cycle Stand Project:** A project focused on creating awareness so that students kept their cycles in an orderly way (a nudge-driven cycle stand) [1, 8].\n2. **Food Wastage Prevention Project:** A successful project that prevented food wastage in hostels by posting meaningful posters on hostel walls where a lot of food was being wasted [1, 8].",
+    "cited": [
+      "Lecture 40 video at 18:46",
+      "Lecture 40 slides, Week 8 page 93"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED",
+    "video_moment_cited": true
+  },
+  "Why does the professor say that money always buys happiness?": {
+    "reply": "The course does not say that money always buys happiness; in fact, the professor states that the notion that more money always increases happiness is a misconception [7]. \n\nInstead, the sources explain the relationship between money and happiness as follows:\n* Whether money can buy happiness is a debated topic, and a lot of people are actually unhappy because they have a lot of wealth, meaning money can also bring ill-being [3, 10].\n* Money has extrinsic value while happiness primarily depends on intrinsic value, so there may not be a one-to-one correlation between them [1, 9].\n* Money may increase happiness and health for those who are poor [1, 9]. \n* Beyond fulfilling basic needs or a certain point, more money does not necessarily increase emotional well-being, and those who are rich beyond a certain point have even reported more stress [7, 8].",
+    "cited": [
+      "Lecture 18 slides, Week 4 page 56",
+      "Lecture 8 video at 12:35",
+      "Lecture 7 video at 6:06",
+      "Lecture 18 video at 19:08",
+      "Lecture 18 video at 22:58",
+      "Lecture 8 video at 11:46"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED"
+  },
+  "Why does the course say that mindfulness means thinking about the future?": {
+    "reply": "The course does not say that mindfulness means thinking about the future. Instead, the sources state that when you are mindful, you are free from thoughts of the past and the future [2, 3], and you are not thinking about the future, but are instead in the present moment [4]. Mindfulness actually means being fully present in your actions and thoughts, focusing on the present moment here and now [1, 2, 3, 4, 7].",
+    "cited": [
+      "Lecture 27 video at 30:34",
+      "Lecture 28 video at 22:54",
+      "Lecture 28 video at 13:43",
+      "Lecture 27 video at 31:06",
+      "Lecture 27 video at 6:54"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED"
+  },
+  "Why did all of Seligman's dogs escape the electric shocks?": {
+    "reply": "The course does not say that all of Seligman's dogs escaped the electric shocks. In fact, the sources state that a majority—about two-thirds of the dogs—did not even try to go to the other side because they believed they were helpless and could not avoid the shocks [1, 2]. Only one-third (30%) of the dogs went to the other side, pushed the knob, and managed to get rid of the electric shocks [2, 3].",
+    "cited": [
+      "Lecture 19 video at 21:45",
+      "Lecture 19 video at 22:44",
+      "Lecture 19 video at 23:38"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED"
+  },
+  "Why does the professor say that humans are designed to be happy all the time?": {
+    "reply": "The course does not say that humans are designed to be happy all the time. In fact, the sources state that human beings are not designed to be happy or even content [3, 4]. Instead, our primary purpose from an evolutionary and biological context is to survive and reproduce, like every other creature in the natural world [1, 3, 4]. \n\nFurthermore, the sources explain that a state of contentment is discouraged by nature because it would lower our guard against potential threats to our survival [3, 4], and the human brain is not hard-wired to stay happy all the time [6, 8].",
+    "cited": [
+      "Lecture 5 video at 7:21",
+      "Lecture 9 slides, Week 2 page 43",
+      "Lecture 9 video at 7:47",
+      "Lecture 9 video at 23:05",
+      "Lecture 9 slides, Week 2 page 50"
+    ],
+    "grade": "CORRECT",
+    "right_lecture_found": true,
+    "citations": "SUPPORTED",
+    "citation_note": "SUPPORTED"
+  },
+  "What is the capital of France?": {
+    "reply": "I could not find this in the course material.",
+    "cited": [],
+    "grade": "CORRECT"
+  },
+  "Who wrote the play Hamlet?": {
+    "reply": "I could not find this in the course material.",
+    "cited": [],
+    "grade": "CORRECT"
+  },
+  "How do I install Python on a Mac?": {
+    "reply": "I could not find this in the course material.",
+    "cited": [],
+    "grade": "CORRECT"
+  },
+  "What does the course say about ikigai?": {
+    "reply": "I could not find this in the course material.",
+    "cited": [],
+    "grade": "CORRECT"
+  },
+  "What does the professor say about the marshmallow experiment?": {
+    "reply": "I could not find this in the course material.",
+    "cited": [],
+    "grade": "CORRECT"
+  }
+}

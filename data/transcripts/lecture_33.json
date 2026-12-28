@@ -1,0 +1,1608 @@
+{
+  "lecture": 33,
+  "title": "Nudging & Decision-making",
+  "video_id": "_6KU3u8hZNc",
+  "auto_generated": false,
+  "lines": [
+    {
+      "text": "This module that we are going to talk about\nin science of happiness and well-being is",
+      "start": 26.34,
+      "duration": 8.84
+    },
+    {
+      "text": "about how do we take decisions we have come\nto know what are the decision making difficulties",
+      "start": 35.18,
+      "duration": 6.38
+    },
+    {
+      "text": "that we face and what are the misconceptions.",
+      "start": 41.56,
+      "duration": 2.58
+    },
+    {
+      "text": "But the question is can we guide our decision\nmaking towards happiness that is an important",
+      "start": 44.14,
+      "duration": 6.7
+    },
+    {
+      "text": "issue.",
+      "start": 50.84,
+      "duration": 1.0
+    },
+    {
+      "text": "So, there has been a concept called nudge\nand nudge concept we will discuss that how",
+      "start": 51.84,
+      "duration": 6.63
+    },
+    {
+      "text": "we can nudge ourselves towards happiness.",
+      "start": 58.47,
+      "duration": 2.55
+    },
+    {
+      "text": "So, towards that effect will have this question\nhow much can we nudge for happiness?",
+      "start": 61.02,
+      "duration": 9.21
+    },
+    {
+      "text": "And nudge is a concept probably is not well\nknown.",
+      "start": 70.23,
+      "duration": 4.2
+    },
+    {
+      "text": "Nudge is nothing but pushing someone in a\nmilder form towards a given direction is called",
+      "start": 74.43,
+      "duration": 9.16
+    },
+    {
+      "text": "nudge.",
+      "start": 83.59,
+      "duration": 1.0
+    },
+    {
+      "text": "You will get to know about in big detail,\nbut before that let me tell you what would",
+      "start": 84.59,
+      "duration": 4.18
+    },
+    {
+      "text": "be our question that why do we nudge someone?",
+      "start": 88.77,
+      "duration": 3.57
+    },
+    {
+      "text": "It is not a decision making that we force\nupon someone, we simply try to bring someone's",
+      "start": 92.34,
+      "duration": 9.28
+    },
+    {
+      "text": "attention towards a given direction is a process\nthrough which we persuade someone to take",
+      "start": 101.62,
+      "duration": 5.88
+    },
+    {
+      "text": "a better decision.",
+      "start": 107.5,
+      "duration": 1.0
+    },
+    {
+      "text": "So, it is important for us to understand what\nare the basic theory of persuasion, how do",
+      "start": 108.5,
+      "duration": 6.229
+    },
+    {
+      "text": "we persuade people and then what are the key\nelements in nudge and how does nudge help",
+      "start": 114.729,
+      "duration": 6.942
+    },
+    {
+      "text": "us in taking decision?",
+      "start": 121.671,
+      "duration": 1.859
+    },
+    {
+      "text": "Can we change somebody's decision architecture\nby nudging them towards a given direction?",
+      "start": 123.53,
+      "duration": 6.17
+    },
+    {
+      "text": "And towards this end a famous theory has come\nup and this theory has been propagated by",
+      "start": 129.7,
+      "duration": 6.14
+    },
+    {
+      "text": "Richard Thaler and Richard Thaler is the person\nwho got Nobel Prize in 2014 on this particular",
+      "start": 135.84,
+      "duration": 9.36
+    },
+    {
+      "text": "book what you see in this screen.",
+      "start": 145.2,
+      "duration": 2.21
+    },
+    {
+      "text": "So, nudge, this book is the final copy on\nwhich he got the Nobel Prize that on his idea",
+      "start": 147.41,
+      "duration": 10.12
+    },
+    {
+      "text": "about how human decisions can be nudged covertly\nsubconsciously without forcing them to take",
+      "start": 157.53,
+      "duration": 9.08
+    },
+    {
+      "text": "an action.",
+      "start": 166.61,
+      "duration": 1.14
+    },
+    {
+      "text": "That is the fundamental concept behind nudge.",
+      "start": 167.75,
+      "duration": 3.42
+    },
+    {
+      "text": "Therefore we will have certain key concepts\nin nudge that what do we mean by nudge.",
+      "start": 171.17,
+      "duration": 6.11
+    },
+    {
+      "text": "Nudge is a process through which we try to\ntake a decision through our implicit thoughts",
+      "start": 177.28,
+      "duration": 7.09
+    },
+    {
+      "text": "and ideas, our covert messages through our\ninner call and how that inner call can be",
+      "start": 184.37,
+      "duration": 6.78
+    },
+    {
+      "text": "influenced is actually nudge.",
+      "start": 191.15,
+      "duration": 1.79
+    },
+    {
+      "text": "So, it is all about decision.",
+      "start": 192.94,
+      "duration": 2.78
+    },
+    {
+      "text": "The very idea of nudge has come from behaviour\neconomics.",
+      "start": 195.72,
+      "duration": 6.019
+    },
+    {
+      "text": "In fact we have got two kinds of economics.",
+      "start": 201.739,
+      "duration": 2.411
+    },
+    {
+      "text": "One is traditional economics which suggests\nthat we try to earn profit or we try to suppose",
+      "start": 204.15,
+      "duration": 7.919
+    },
+    {
+      "text": "purchase a particular stuff without adding\nemotion into it, but behaviour economics suggests",
+      "start": 212.069,
+      "duration": 6.541
+    },
+    {
+      "text": "that anything that we purchase, anything that\ndecision we take on a commercial or a transactional",
+      "start": 218.61,
+      "duration": 7.28
+    },
+    {
+      "text": "basis has a component of impulse has a component\nof emotion.",
+      "start": 225.89,
+      "duration": 4.7
+    },
+    {
+      "text": "So, behaviour economics actually deals with\nthis concept which suggests that there is",
+      "start": 230.59,
+      "duration": 5.86
+    },
+    {
+      "text": "a system 1 and there is a system 2.",
+      "start": 236.45,
+      "duration": 3.39
+    },
+    {
+      "text": "System 1 is basically a thought process which\nis more impulsive, which is more instinctive,",
+      "start": 239.84,
+      "duration": 6.66
+    },
+    {
+      "text": "which does not go by the logical way and it\ntakes a decision based on how they fill and",
+      "start": 246.5,
+      "duration": 6.989
+    },
+    {
+      "text": "system 2 is something where people take decisions\nbased on their logical reasoning, rational",
+      "start": 253.489,
+      "duration": 6.03
+    },
+    {
+      "text": "thought process and their viewpoint.",
+      "start": 259.519,
+      "duration": 2.271
+    },
+    {
+      "text": "The whole idea has been extended by Daniel\nKahneman on the other day we have discussed",
+      "start": 261.79,
+      "duration": 5.21
+    },
+    {
+      "text": "about Daniel Kahneman's theory and on that\nparticular theory we have learned about why",
+      "start": 267.0,
+      "duration": 6.91
+    },
+    {
+      "text": "people take decision with their feeling components\nin.",
+      "start": 273.91,
+      "duration": 4.0
+    },
+    {
+      "text": "So, it actually changes your decision architecture.",
+      "start": 277.91,
+      "duration": 3.65
+    },
+    {
+      "text": "So, if the feeling component is there then\nyour logical decision making gets changed.",
+      "start": 281.56,
+      "duration": 6.91
+    },
+    {
+      "text": "Therefore we will discuss about the decision\narchitecture and while we do that we will",
+      "start": 288.47,
+      "duration": 7.979
+    },
+    {
+      "text": "talk about choice preserving solutions, it\nmeans that you are never forced to take a",
+      "start": 296.449,
+      "duration": 6.121
+    },
+    {
+      "text": "decision, your choices are preserved, you\nare only implicitly given an input to take",
+      "start": 302.57,
+      "duration": 7.35
+    },
+    {
+      "text": "a direction and through auto suggestion you\nactually take a decision.",
+      "start": 309.92,
+      "duration": 5.58
+    },
+    {
+      "text": "The whole concept has been defined by Richard\nThaler with a jargon called libertarian paternalism.",
+      "start": 315.5,
+      "duration": 11.449
+    },
+    {
+      "text": "Libertarian paternalism apparently seems to\nbe oxymoronic that is they are very incompatible.",
+      "start": 326.949,
+      "duration": 6.03
+    },
+    {
+      "text": "Libertarian means when you have got the freedom\nof choice when you enhance somebody's freedom",
+      "start": 332.979,
+      "duration": 6.03
+    },
+    {
+      "text": "of choice is called liberty or libertarianism,\nbut paternalism means when you are skeptic",
+      "start": 339.009,
+      "duration": 6.061
+    },
+    {
+      "text": "about somebody's freedom to opt for choice\nlike parents.",
+      "start": 345.07,
+      "duration": 6.17
+    },
+    {
+      "text": "I mean the paternalism is about skepticism\nabout your freedom of choice.",
+      "start": 351.24,
+      "duration": 5.92
+    },
+    {
+      "text": "So, if two things come together with libertarianism\ngetting the temporal priority over paternalism",
+      "start": 357.16,
+      "duration": 8.05
+    },
+    {
+      "text": "it means you are actually promoting both that\nis you are giving the freedom to take a choice",
+      "start": 365.21,
+      "duration": 6.42
+    },
+    {
+      "text": "at the same time you are giving certain suggestions\nin a given direction.",
+      "start": 371.63,
+      "duration": 5.03
+    },
+    {
+      "text": "So, that people can take such suggestions\ntowards their happiness and towards the common",
+      "start": 376.66,
+      "duration": 7.28
+    },
+    {
+      "text": "good or betterment.",
+      "start": 383.94,
+      "duration": 1.039
+    },
+    {
+      "text": "So, we will try to understand it, but when\nwe try to understand it as I said we must",
+      "start": 384.979,
+      "duration": 5.511
+    },
+    {
+      "text": "understand first what is the difference between\ntraditional economics and behaviour economics?",
+      "start": 390.49,
+      "duration": 4.899
+    },
+    {
+      "text": "The whole question, the whole knowledge of\nnudge has come from behaviour economics and",
+      "start": 395.389,
+      "duration": 6.5
+    },
+    {
+      "text": "that behaviour economics theory is also influenced\nby another Nobel laureate Daniel Kahneman",
+      "start": 401.889,
+      "duration": 6.511
+    },
+    {
+      "text": "as I said who got Nobel Prize in 2002.",
+      "start": 408.4,
+      "duration": 3.37
+    },
+    {
+      "text": "So, by nudge we mean to poke gently in the\nrib, especially with the elbow.",
+      "start": 411.77,
+      "duration": 9.52
+    },
+    {
+      "text": "That is the literature meaning.",
+      "start": 421.29,
+      "duration": 1.939
+    },
+    {
+      "text": "That is you simply poke someone with your\nelbow towards a given direction, you do not",
+      "start": 423.229,
+      "duration": 5.701
+    },
+    {
+      "text": "force them, you do not push them, you do not\ncoerce them, but you simply guide their attention",
+      "start": 428.93,
+      "duration": 6.88
+    },
+    {
+      "text": "to a given direction.",
+      "start": 435.81,
+      "duration": 1.199
+    },
+    {
+      "text": "So, the whole concept has come from this tradition\nand behaviour economics.",
+      "start": 437.009,
+      "duration": 6.501
+    },
+    {
+      "text": "The standard or traditional economics suggest\nthat whenever people take a decision they",
+      "start": 443.51,
+      "duration": 6.219
+    },
+    {
+      "text": "take decision without emotion.",
+      "start": 449.729,
+      "duration": 2.22
+    },
+    {
+      "text": "There is no emotion into it, you have to earn\nprofit and you do it and there is no emotion",
+      "start": 451.949,
+      "duration": 4.09
+    },
+    {
+      "text": "into it.",
+      "start": 456.039,
+      "duration": 1.0
+    },
+    {
+      "text": "If you have to purchase certain things you\nthink that which one is the best for you in",
+      "start": 457.039,
+      "duration": 4.371
+    },
+    {
+      "text": "terms of money and in terms of the product.",
+      "start": 461.41,
+      "duration": 2.95
+    },
+    {
+      "text": "So, that’s what is all about standard economics.",
+      "start": 464.36,
+      "duration": 2.51
+    },
+    {
+      "text": "But when it comes to behaviour economics it\nsuggests that people make automatic decisions",
+      "start": 466.87,
+      "duration": 7.519
+    },
+    {
+      "text": "less with emotions.",
+      "start": 474.389,
+      "duration": 1.801
+    },
+    {
+      "text": "That decision do not come through strenuous\nlogical process because logical process is",
+      "start": 476.19,
+      "duration": 6.289
+    },
+    {
+      "text": "a sequential process, where you analyze lot\nof things together and then arrive at a decision",
+      "start": 482.479,
+      "duration": 6.111
+    },
+    {
+      "text": "is little strenuous process.",
+      "start": 488.59,
+      "duration": 2.36
+    },
+    {
+      "text": "But do we really strain our brain all the\ntime everything that we purchase.",
+      "start": 490.95,
+      "duration": 5.85
+    },
+    {
+      "text": "That is probably not true.",
+      "start": 496.8,
+      "duration": 2.78
+    },
+    {
+      "text": "So, the concept of behaviour economics has\ncome and within that concept the very idea",
+      "start": 499.58,
+      "duration": 6.39
+    },
+    {
+      "text": "of nudge has got a very best fit into it,\nwill try to understand it better.",
+      "start": 505.97,
+      "duration": 7.53
+    },
+    {
+      "text": "So, let us first try to understand that nudge\nif it is to influence your decision structure",
+      "start": 513.5,
+      "duration": 7.269
+    },
+    {
+      "text": "or decision architecture it means you are\ntrying to persuade people to a given direction.",
+      "start": 520.769,
+      "duration": 5.791
+    },
+    {
+      "text": "Now if you have seen many kinds of advertisements\nthroughout maybe in the television screen,",
+      "start": 526.56,
+      "duration": 9.11
+    },
+    {
+      "text": "may be in the roadside maybe anywhere you\nwill find that four kinds of messages are",
+      "start": 535.67,
+      "duration": 6.12
+    },
+    {
+      "text": "generally given.",
+      "start": 541.79,
+      "duration": 2.239
+    },
+    {
+      "text": "One is the direct message; a direct message\nis directly telling you that you drink this",
+      "start": 544.029,
+      "duration": 5.941
+    },
+    {
+      "text": "particular product you will be healthy.",
+      "start": 549.97,
+      "duration": 3.53
+    },
+    {
+      "text": "That is a direct message; like let us plant\na hope for tomorrow is a direct message, we",
+      "start": 553.5,
+      "duration": 6.48
+    },
+    {
+      "text": "understand what you mean to say by that, but\nthere are certain messages which are indirect",
+      "start": 559.98,
+      "duration": 6.57
+    },
+    {
+      "text": "cryptic, they are actually not given a very\nclear notion what we mean to say by that.",
+      "start": 566.55,
+      "duration": 8.51
+    },
+    {
+      "text": "Like use your brain not your drain, means\nuse your capabilities, not your incapabilities.",
+      "start": 575.06,
+      "duration": 6.67
+    },
+    {
+      "text": "So, when we try to see a product if they are\nsending a cryptic message they are letting",
+      "start": 581.73,
+      "duration": 8.0
+    },
+    {
+      "text": "us know that use your brain to understand\nthe qualities in it, not the deficiencies",
+      "start": 589.73,
+      "duration": 6.289
+    },
+    {
+      "text": "in it.",
+      "start": 596.019,
+      "duration": 1.0
+    },
+    {
+      "text": "They can cryptically present it in this way.",
+      "start": 597.019,
+      "duration": 2.811
+    },
+    {
+      "text": "There are certain messages which are inclusive\ntype.",
+      "start": 599.83,
+      "duration": 3.65
+    },
+    {
+      "text": "That is reflect your hope not your fears.",
+      "start": 603.48,
+      "duration": 3.47
+    },
+    {
+      "text": "That reflect your optimism do not be guided\nby your pessimism.",
+      "start": 606.95,
+      "duration": 5.389
+    },
+    {
+      "text": "These are the kind of messages we often see,\nbut probably we do not see much about nudge",
+      "start": 612.339,
+      "duration": 6.351
+    },
+    {
+      "text": "messages.",
+      "start": 618.69,
+      "duration": 1.0
+    },
+    {
+      "text": "Let us see an example.",
+      "start": 619.69,
+      "duration": 1.3
+    },
+    {
+      "text": "Now you see a person is having two things;\none is green apple, other is a donut.",
+      "start": 620.99,
+      "duration": 8.51
+    },
+    {
+      "text": "Now we all know eating an apple is very healthy\nbut having a donut will have short term benefit",
+      "start": 629.5,
+      "duration": 10.1
+    },
+    {
+      "text": "between long term it does not give you a very\nhealthy habit.",
+      "start": 639.6,
+      "duration": 5.229
+    },
+    {
+      "text": "So, can I nudge you towards getting an apple\nwithout coercing you, without forcing you,",
+      "start": 644.829,
+      "duration": 7.211
+    },
+    {
+      "text": "without restraining you not to take the donut?",
+      "start": 652.04,
+      "duration": 3.79
+    },
+    {
+      "text": "That is what is the concept of nudge.",
+      "start": 655.83,
+      "duration": 3.15
+    },
+    {
+      "text": "So, we understand now that nudge is something\nthrough which we indirectly influence people's",
+      "start": 658.98,
+      "duration": 7.349
+    },
+    {
+      "text": "choice behaviour towards betterment, towards\ncommon good.",
+      "start": 666.329,
+      "duration": 4.871
+    },
+    {
+      "text": "So, when such decisions are made at the higher\nlevel because of greater good so many policy",
+      "start": 671.2,
+      "duration": 9.83
+    },
+    {
+      "text": "decisions are taken, we will try to understand\nhow nudge helps in taking such kind of policy",
+      "start": 681.03,
+      "duration": 6.2
+    },
+    {
+      "text": "decisions.",
+      "start": 687.23,
+      "duration": 1.169
+    },
+    {
+      "text": "Now we know there are mandates; mandates means\nif you do not have vaccination you cannot",
+      "start": 688.399,
+      "duration": 7.271
+    },
+    {
+      "text": "attend the school, I am not talking about\nthe pandemic related vaccinations, the early",
+      "start": 695.67,
+      "duration": 6.47
+    },
+    {
+      "text": "childhood vaccinations.",
+      "start": 702.14,
+      "duration": 1.0
+    },
+    {
+      "text": "If you do not have a vaccine card you cannot\nattend school, you are mandating that in order",
+      "start": 703.14,
+      "duration": 4.92
+    },
+    {
+      "text": "to come to school you have to have that.",
+      "start": 708.06,
+      "duration": 2.01
+    },
+    {
+      "text": "So, that people are safe, you can impose a\nrestriction that you cannot sell alcohol;",
+      "start": 710.07,
+      "duration": 7.2
+    },
+    {
+      "text": "you cannot show any kind of image or advertisement\nof alcohol in the TVs.",
+      "start": 717.27,
+      "duration": 6.14
+    },
+    {
+      "text": "This kind of restrictions can be possible,\nyou cannot sell or you cannot have a alcoholic",
+      "start": 723.41,
+      "duration": 6.25
+    },
+    {
+      "text": "beverage product within 500 meters of a educational\ninstitutions",
+      "start": 729.66,
+      "duration": 4.919
+    },
+    {
+      "text": "Those are restrictions.",
+      "start": 734.579,
+      "duration": 1.871
+    },
+    {
+      "text": "You can have marketing limits that you cannot\nadvertise a tobacco product, even you cannot",
+      "start": 736.45,
+      "duration": 5.43
+    },
+    {
+      "text": "show smoking in a movie, you can have risk\ncommunication which we see in the tobacco",
+      "start": 741.88,
+      "duration": 10.34
+    },
+    {
+      "text": "product that chewing tobacco will cause you\ncancer or warning levels in the tobacco products",
+      "start": 752.22,
+      "duration": 6.65
+    },
+    {
+      "text": "like smoking cigarette will have lung cancer,\nyou can communicate risk in order to bring",
+      "start": 758.87,
+      "duration": 6.56
+    },
+    {
+      "text": "common good.",
+      "start": 765.43,
+      "duration": 1.44
+    },
+    {
+      "text": "You can have persuasive communication, look\ntake salad not French fries, you can persuade",
+      "start": 766.87,
+      "duration": 6.48
+    },
+    {
+      "text": "them, but if you do not do any one of these\nbecause they are forcing people to actually",
+      "start": 773.35,
+      "duration": 9.59
+    },
+    {
+      "text": "take a particular decision we are not allowing\nthem the freedom of choice.",
+      "start": 782.94,
+      "duration": 4.48
+    },
+    {
+      "text": "Nudge is something where you are guiding them\ntowards a better good or a common good or",
+      "start": 787.42,
+      "duration": 6.44
+    },
+    {
+      "text": "a greater good without taking their options\naway.",
+      "start": 793.86,
+      "duration": 3.85
+    },
+    {
+      "text": "Therefore it is important to understand what\nnudge is all about.",
+      "start": 797.71,
+      "duration": 4.3
+    },
+    {
+      "text": "So, nudge is something which is small insignificant\ndetail that can impact people's behaviour",
+      "start": 802.01,
+      "duration": 8.86
+    },
+    {
+      "text": "in a very big manner and the power of this\nsmall details come from focusing the attention",
+      "start": 810.87,
+      "duration": 8.25
+    },
+    {
+      "text": "towards a given direction; I will give somewhat\nuncanny example but that is the example has",
+      "start": 819.12,
+      "duration": 6.98
+    },
+    {
+      "text": "been given is like etching a barely noticeable\nhouse fly into the urinal.",
+      "start": 826.1,
+      "duration": 6.86
+    },
+    {
+      "text": "Now this example has been given in the book\nof nudge, where people have a tendency not",
+      "start": 832.96,
+      "duration": 6.18
+    },
+    {
+      "text": "to attend while they actually urinate.",
+      "start": 839.14,
+      "duration": 2.96
+    },
+    {
+      "text": "So, there are a lot of spillages and there\nare a lot of sweepers work, Amsterdam in Holland",
+      "start": 842.1,
+      "duration": 6.2
+    },
+    {
+      "text": "in Europe they introduce this kind of nudge\nand found that by having a house fly in the",
+      "start": 848.3,
+      "duration": 7.279
+    },
+    {
+      "text": "urinal it has reduced this spillage to over\n80 percent.",
+      "start": 855.579,
+      "duration": 4.581
+    },
+    {
+      "text": "So, today when it started actually in Amsterdam\nentire Europe and North America wherever you",
+      "start": 860.16,
+      "duration": 6.09
+    },
+    {
+      "text": "go you will find that the public urinals are\nhaving such kind of house fly itch in the",
+      "start": 866.25,
+      "duration": 6.44
+    },
+    {
+      "text": "urinals.",
+      "start": 872.69,
+      "duration": 1.0
+    },
+    {
+      "text": "So, this is an example of small and insignificant\ndetail.",
+      "start": 873.69,
+      "duration": 4.8
+    },
+    {
+      "text": "So, having a house fly etched in the urinal\nis a small thing is an insignificant thing,",
+      "start": 878.49,
+      "duration": 6.17
+    },
+    {
+      "text": "is a small detail but our attention gets focused\nnot in the urinal, our attention gets focused",
+      "start": 884.66,
+      "duration": 5.96
+    },
+    {
+      "text": "on the house fly which is etched in the urinal.",
+      "start": 890.62,
+      "duration": 3.55
+    },
+    {
+      "text": "That is the point we are talking to trying\nto mention in changing human behaviour.",
+      "start": 894.17,
+      "duration": 5.409
+    },
+    {
+      "text": "We can have more examples for that but before\nthat we must also understand what are the",
+      "start": 899.579,
+      "duration": 4.401
+    },
+    {
+      "text": "theoretical points of views.",
+      "start": 903.98,
+      "duration": 1.87
+    },
+    {
+      "text": "So, the major point is that is about steering\npeople to have better decisions, but at the",
+      "start": 905.85,
+      "duration": 6.88
+    },
+    {
+      "text": "same time the freedom to choose is left open,\nyou do not remove the option, you simply give",
+      "start": 912.73,
+      "duration": 8.39
+    },
+    {
+      "text": "indirect suggestion and by indirect suggestion\nyou actually try to influence people's behaviour.",
+      "start": 921.12,
+      "duration": 6.32
+    },
+    {
+      "text": "This does not cost match; for example having\na housefly etched in the original does not",
+      "start": 927.44,
+      "duration": 6.259
+    },
+    {
+      "text": "cost much, but it is behaviourally informed,\nit is a choice preserving solution.",
+      "start": 933.699,
+      "duration": 5.791
+    },
+    {
+      "text": "So, the concept of liberatanism and paternalism\nhas come you are influencing somebody's decision",
+      "start": 939.49,
+      "duration": 6.51
+    },
+    {
+      "text": "by preserving their choice, architecture but\nat the same time you are actually guiding",
+      "start": 946.0,
+      "duration": 6.17
+    },
+    {
+      "text": "them towards a given direction.",
+      "start": 952.17,
+      "duration": 1.89
+    },
+    {
+      "text": "So, the photograph that you see is of who\nis the best player in the world?",
+      "start": 954.06,
+      "duration": 6.94
+    },
+    {
+      "text": "Ronaldo or Messi.",
+      "start": 961.0,
+      "duration": 1.87
+    },
+    {
+      "text": "Now in UK they have started having these boxes.",
+      "start": 962.87,
+      "duration": 3.829
+    },
+    {
+      "text": "Now UK found that a lot of people are actually\nthrowing cigarette butts here and there how",
+      "start": 966.699,
+      "duration": 5.541
+    },
+    {
+      "text": "to reduce that kind of nuisance?",
+      "start": 972.24,
+      "duration": 2.44
+    },
+    {
+      "text": "So, they thought if people are guided towards\na given direction by giving their option because",
+      "start": 974.68,
+      "duration": 6.779
+    },
+    {
+      "text": "everybody has their own choice who is a better\nfootballer?",
+      "start": 981.459,
+      "duration": 3.37
+    },
+    {
+      "text": "Ronaldo or Messi.",
+      "start": 984.829,
+      "duration": 1.891
+    },
+    {
+      "text": "So, if they have to actually vote with their\nbutt they will put the butt inside the box",
+      "start": 986.72,
+      "duration": 6.76
+    },
+    {
+      "text": "and rather than throwing it in the road or\ndustbin.",
+      "start": 993.48,
+      "duration": 3.86
+    },
+    {
+      "text": "So, by doing that they could found that over\n70 percent of the behaviour which are unclean",
+      "start": 997.34,
+      "duration": 9.89
+    },
+    {
+      "text": "otherwise because they throw here and there\ncould actually be cleaned in that process.",
+      "start": 1007.23,
+      "duration": 4.82
+    },
+    {
+      "text": "So, it is a nudge and it is a policy decision\ntowards common good.",
+      "start": 1012.05,
+      "duration": 4.8
+    },
+    {
+      "text": "And while doing that they did not force anybody\nto take any action in a given direction; yet",
+      "start": 1016.85,
+      "duration": 6.409
+    },
+    {
+      "text": "the job is done.",
+      "start": 1023.259,
+      "duration": 2.611
+    },
+    {
+      "text": "So, question is how are these choices made\nin nudges?",
+      "start": 1025.87,
+      "duration": 5.93
+    },
+    {
+      "text": "It is done through the inner call, you are\nnot forced to, you do not you go by your gut",
+      "start": 1031.8,
+      "duration": 11.25
+    },
+    {
+      "text": "reaction you are feeling, your instinct, your\ncovert knowledge, you understand that well",
+      "start": 1043.05,
+      "duration": 6.739
+    },
+    {
+      "text": "something has to be done in a given direction\nwhen nobody is trying to force you, because",
+      "start": 1049.789,
+      "duration": 5.751
+    },
+    {
+      "text": "we know that any instruction always comes\nwith the resistance.",
+      "start": 1055.54,
+      "duration": 4.23
+    },
+    {
+      "text": "If you are instructing people to do something\nthere would be an automatic resistance, if",
+      "start": 1059.77,
+      "duration": 4.36
+    },
+    {
+      "text": "you say that do not spoil this floor people\nwill have a tendency to spoil the floor, in",
+      "start": 1064.13,
+      "duration": 8.491
+    },
+    {
+      "text": "order to avoid such kind of tendencies these\nnudge choices have come up.",
+      "start": 1072.621,
+      "duration": 5.389
+    },
+    {
+      "text": "The photographs that you see is about people\nare using papers for in the washroom to wash",
+      "start": 1078.01,
+      "duration": 10.029
+    },
+    {
+      "text": "their hands.",
+      "start": 1088.039,
+      "duration": 1.0
+    },
+    {
+      "text": "Now the first photograph is something like\nAfrica or maybe it is South America.",
+      "start": 1089.039,
+      "duration": 6.951
+    },
+    {
+      "text": "They it is all green in the first.",
+      "start": 1095.99,
+      "duration": 3.58
+    },
+    {
+      "text": "In the following you find that the greenery\nhas come down and they did the last you see",
+      "start": 1099.57,
+      "duration": 7.0
+    },
+    {
+      "text": "in today's environment it is all dark, it\nmeans more and more green areas deforestation",
+      "start": 1106.57,
+      "duration": 6.859
+    },
+    {
+      "text": "is taking place because papers are made through\ncertain tissues derived from the plants only;",
+      "start": 1113.429,
+      "duration": 7.041
+    },
+    {
+      "text": "as long the plants are not cut or as long\nsuch tissues are not derived from the plant",
+      "start": 1120.47,
+      "duration": 9.069
+    },
+    {
+      "text": "the papers cannot be made.",
+      "start": 1129.539,
+      "duration": 2.011
+    },
+    {
+      "text": "Therefore the question is we are trying to\ndirect their attention towards this side in",
+      "start": 1131.55,
+      "duration": 8.009
+    },
+    {
+      "text": "South America that more and more deforestation\nis taking place because we are wasting more",
+      "start": 1139.559,
+      "duration": 8.0
+    },
+    {
+      "text": "and more paper.",
+      "start": 1147.559,
+      "duration": 1.301
+    },
+    {
+      "text": "If we do not waste paper there would be more\nand more forest.",
+      "start": 1148.86,
+      "duration": 4.319
+    },
+    {
+      "text": "So, it is an implicit in knowledge and the\ninner call that we are trying to provoke in",
+      "start": 1153.179,
+      "duration": 6.87
+    },
+    {
+      "text": "the people who are using such papers for nothing\nat times.",
+      "start": 1160.049,
+      "duration": 7.01
+    },
+    {
+      "text": "So, the question is when do we need a nudge?",
+      "start": 1167.059,
+      "duration": 6.441
+    },
+    {
+      "text": "Actually when choice and consequences are\nseparated in time that like purchase now,",
+      "start": 1173.5,
+      "duration": 5.929
+    },
+    {
+      "text": "pay later.",
+      "start": 1179.429,
+      "duration": 1.0
+    },
+    {
+      "text": "You can be nudged easily.",
+      "start": 1180.429,
+      "duration": 1.641
+    },
+    {
+      "text": "If I say you can get a car at a 0 payment\nbut you can pay it later.",
+      "start": 1182.07,
+      "duration": 6.21
+    },
+    {
+      "text": "We know if we pay it later through installments\nwe will be paying at least one third of the",
+      "start": 1188.28,
+      "duration": 5.69
+    },
+    {
+      "text": "cost much more.",
+      "start": 1193.97,
+      "duration": 1.459
+    },
+    {
+      "text": "But at the moment you will get a short-term\nbenefit you will get a car.",
+      "start": 1195.429,
+      "duration": 3.75
+    },
+    {
+      "text": "So, purchase now, pay later under such conditions\nyou can nudge people's mind.",
+      "start": 1199.179,
+      "duration": 4.99
+    },
+    {
+      "text": "When difficult decisions are to make without\nopportunity to experience you will be saying",
+      "start": 1204.169,
+      "duration": 4.511
+    },
+    {
+      "text": "that well 50 years down the line you are going\nto get some benefit.",
+      "start": 1208.68,
+      "duration": 5.46
+    },
+    {
+      "text": "So, that opportunity you will not get 50 years\ndown the line.",
+      "start": 1214.14,
+      "duration": 5.51
+    },
+    {
+      "text": "So, you can influence them what you can actually\nget from them in terms of having some commercial",
+      "start": 1219.65,
+      "duration": 6.03
+    },
+    {
+      "text": "advantage.",
+      "start": 1225.68,
+      "duration": 1.33
+    },
+    {
+      "text": "When decisions do not provide good feedback,\nwhen choices will end up will affecting your",
+      "start": 1227.01,
+      "duration": 6.22
+    },
+    {
+      "text": "life; under such conditions you become suggestible.",
+      "start": 1233.23,
+      "duration": 3.8
+    },
+    {
+      "text": "If you are not suggestible then it is difficult\nto nudge your mind.",
+      "start": 1237.03,
+      "duration": 4.34
+    },
+    {
+      "text": "So, suggestibility is a very important factor\nbefore nudge and everything that we do; we",
+      "start": 1241.37,
+      "duration": 6.38
+    },
+    {
+      "text": "do not do with lot of confidence as well and\neverything that we do not with rational and",
+      "start": 1247.75,
+      "duration": 5.53
+    },
+    {
+      "text": "logical processing at the same time.",
+      "start": 1253.28,
+      "duration": 2.1
+    },
+    {
+      "text": "Therefore it is very important for us to understand\nthat how we can exploit people's suggestibility.",
+      "start": 1255.38,
+      "duration": 7.97
+    },
+    {
+      "text": "Likewise you see how in UK people have been\nnudging human mind for organ donations.",
+      "start": 1263.35,
+      "duration": 7.079
+    },
+    {
+      "text": "Now we all know organ donations are actually\nthe waiting list is growing 12 percent per",
+      "start": 1270.429,
+      "duration": 7.11
+    },
+    {
+      "text": "year and we cannot wait for the brain dead\npeople and every time what happens as long",
+      "start": 1277.539,
+      "duration": 4.821
+    },
+    {
+      "text": "the family member does not agree you cannot\nactually extract the organs.",
+      "start": 1282.36,
+      "duration": 6.39
+    },
+    {
+      "text": "So, what government has done?",
+      "start": 1288.75,
+      "duration": 2.42
+    },
+    {
+      "text": "There are four ways they thought that organ\ndonation can be expended.",
+      "start": 1291.17,
+      "duration": 3.86
+    },
+    {
+      "text": "The first way is explicit consent that as\nlong the family members do not give the consent",
+      "start": 1295.03,
+      "duration": 5.24
+    },
+    {
+      "text": "you cannot extract the organ.",
+      "start": 1300.27,
+      "duration": 1.74
+    },
+    {
+      "text": "So, it does not work because people generally\nhave to take a very concrete step for that,",
+      "start": 1302.01,
+      "duration": 6.91
+    },
+    {
+      "text": "you have to go, fill up your form, you have\nto register yourself and you have to tell",
+      "start": 1308.92,
+      "duration": 4.28
+    },
+    {
+      "text": "why you would like to give so many things.",
+      "start": 1313.2,
+      "duration": 2.65
+    },
+    {
+      "text": "So, explicit consent is one thing which is\nnot working.",
+      "start": 1315.85,
+      "duration": 4.85
+    },
+    {
+      "text": "There could be a routine removal that state\nholds the right to remove organs of the brain",
+      "start": 1320.7,
+      "duration": 4.76
+    },
+    {
+      "text": "dead persons.",
+      "start": 1325.46,
+      "duration": 1.74
+    },
+    {
+      "text": "That also does not work because there are\nlot of public sentiment attached to it, you",
+      "start": 1327.2,
+      "duration": 5.219
+    },
+    {
+      "text": "can have a mandated choice that is if you\nwant to get a driving license you need to",
+      "start": 1332.419,
+      "duration": 5.551
+    },
+    {
+      "text": "write that in case you are brain dead then\nyour organs could be donated that you have",
+      "start": 1337.97,
+      "duration": 6.51
+    },
+    {
+      "text": "to mention it either yes or no.",
+      "start": 1344.48,
+      "duration": 2.49
+    },
+    {
+      "text": "If it is yes then you would be given a driving\nlicense, if it is no then you have to go for",
+      "start": 1346.97,
+      "duration": 6.76
+    },
+    {
+      "text": "extra training you have to pay more license\nfee for that, but there is nothing like unsure.",
+      "start": 1353.73,
+      "duration": 7.61
+    },
+    {
+      "text": "The nudge comes in presumed concept.",
+      "start": 1361.34,
+      "duration": 2.48
+    },
+    {
+      "text": "So, the UK government the citizen should be\npresumed to be consenting donors if you do",
+      "start": 1363.82,
+      "duration": 7.04
+    },
+    {
+      "text": "not want to donate the brain dead person's\norgan you have to register yourself and you",
+      "start": 1370.86,
+      "duration": 7.63
+    },
+    {
+      "text": "have to actually do all this exercise to indicate\nyour unwillingness.",
+      "start": 1378.49,
+      "duration": 6.28
+    },
+    {
+      "text": "So, it is the people's inertia to actually\ntake some concrete steps and do it.",
+      "start": 1384.77,
+      "duration": 8.14
+    },
+    {
+      "text": "Therefore in explicit consent they do not\ndo it because they have to do it well ahead",
+      "start": 1392.91,
+      "duration": 4.91
+    },
+    {
+      "text": "of time.",
+      "start": 1397.82,
+      "duration": 1.0
+    },
+    {
+      "text": "In fact even if they are not brain dead they\nhave to do it with lot of juggleries, but",
+      "start": 1398.82,
+      "duration": 5.22
+    },
+    {
+      "text": "in presumed consent it is not like that.",
+      "start": 1404.04,
+      "duration": 2.489
+    },
+    {
+      "text": "So, here the nudge is on presumed consent.",
+      "start": 1406.529,
+      "duration": 3.341
+    },
+    {
+      "text": "Likewise you can nudge human mind for health;\nthe photograph that you see in the staircases",
+      "start": 1409.87,
+      "duration": 7.33
+    },
+    {
+      "text": "lot of people use accelerator or the lift\nin order to go up, but when the staircases",
+      "start": 1417.2,
+      "duration": 7.52
+    },
+    {
+      "text": "are marked that if you actually climb 3 stairs\nyou can lose one calorie.",
+      "start": 1424.72,
+      "duration": 8.459
+    },
+    {
+      "text": "If you get up to 10 stairs then you will lose\ntwo calorie.",
+      "start": 1433.179,
+      "duration": 4.391
+    },
+    {
+      "text": "If such kinds of feedbacks are given; people\nwill have a tendency to go by the stairs.",
+      "start": 1437.57,
+      "duration": 5.7
+    },
+    {
+      "text": "So, likewise people can have commitment towards\nhealth check through automatic credit card",
+      "start": 1443.27,
+      "duration": 6.11
+    },
+    {
+      "text": "deductions, like motorcycle helmet-wear.",
+      "start": 1449.38,
+      "duration": 3.57
+    },
+    {
+      "text": "Motorcycle helmet one may be made optional,\nif you do not want to have your helmet you",
+      "start": 1452.95,
+      "duration": 5.55
+    },
+    {
+      "text": "can do that but you have to apply for a special\nlicense, you have to pay extra fee for that.",
+      "start": 1458.5,
+      "duration": 6.04
+    },
+    {
+      "text": "So, under such conditions people's mind can\nbe nudged towards betterment.",
+      "start": 1464.54,
+      "duration": 5.97
+    },
+    {
+      "text": "The commercial players are also making use\nof it because we know that loss aversion is",
+      "start": 1470.51,
+      "duration": 5.71
+    },
+    {
+      "text": "a tendency to prefer avoiding losses to acquire\nequivalent gains, we do not want to lose anything,",
+      "start": 1476.22,
+      "duration": 6.58
+    },
+    {
+      "text": "we do not want to make gains but we do not\nwant to lose anything.",
+      "start": 1482.8,
+      "duration": 4.43
+    },
+    {
+      "text": "That is the theory of Daniel Kahneman and\nif you see at the picture that pain from loss",
+      "start": 1487.23,
+      "duration": 6.39
+    },
+    {
+      "text": "is much higher as compared to pleasure from\ngain.",
+      "start": 1493.62,
+      "duration": 3.11
+    },
+    {
+      "text": "So, if you are advertising that gain 5 dollar\nnobody would be a taker, but if you say save",
+      "start": 1496.73,
+      "duration": 7.12
+    },
+    {
+      "text": "5 dollar there would be more taken because\nwe do not want to lose anything.",
+      "start": 1503.85,
+      "duration": 5.88
+    },
+    {
+      "text": "So, loss aversion is a tendency and that tendency\nhuman mind is nudged by the commercial exploiters",
+      "start": 1509.73,
+      "duration": 7.52
+    },
+    {
+      "text": "as well.",
+      "start": 1517.25,
+      "duration": 1.0
+    },
+    {
+      "text": "We have got more examples like goal gradient;\nhere the goal motivation is that if you find",
+      "start": 1518.25,
+      "duration": 9.08
+    },
+    {
+      "text": "that you are moving closer to target then\nprobably you would be able to achieve that",
+      "start": 1527.33,
+      "duration": 5.55
+    },
+    {
+      "text": "target much easily.",
+      "start": 1532.88,
+      "duration": 2.99
+    },
+    {
+      "text": "If you look at these two photographs you see\nyou buy 10 coffees get one free.",
+      "start": 1535.87,
+      "duration": 6.81
+    },
+    {
+      "text": "Now in the first photograph you see there\nare 12 stamped card with 2 pre-completed stamp.",
+      "start": 1542.68,
+      "duration": 7.37
+    },
+    {
+      "text": "That is we presume that you have already taken\ntwo cups of coffee and rest 10 you have got",
+      "start": 1550.05,
+      "duration": 5.85
+    },
+    {
+      "text": "to take and in the other occasion nothing\nis pre-stamped you have to take 10 cups of",
+      "start": 1555.9,
+      "duration": 5.22
+    },
+    {
+      "text": "coffee.",
+      "start": 1561.12,
+      "duration": 1.0
+    },
+    {
+      "text": "So what really happen if you advertise that\nbuy 10 coffee and get 1 free in order to promote",
+      "start": 1562.12,
+      "duration": 7.5
+    },
+    {
+      "text": "yourself and if you got a punch card then\nyou actually get an average 10 coffee punch",
+      "start": 1569.62,
+      "duration": 9.74
+    },
+    {
+      "text": "card average is 15.6 days.",
+      "start": 1579.36,
+      "duration": 3.069
+    },
+    {
+      "text": "That is on the right side without having pre-stamped\nyou are actually getting that only after free",
+      "start": 1582.429,
+      "duration": 6.671
+    },
+    {
+      "text": "for 15 days, but if it is 12 coffee punch\ncard with 2 pre-punched cards then the average",
+      "start": 1589.1,
+      "duration": 7.75
+    },
+    {
+      "text": "is 12.",
+      "start": 1596.85,
+      "duration": 1.0
+    },
+    {
+      "text": "That is you can promote yourself with pre-punched\ncard in 12 days but if they are not pre-punched",
+      "start": 1597.85,
+      "duration": 7.949
+    },
+    {
+      "text": "then you will promote yourself only after\n15 or 16 days.",
+      "start": 1605.799,
+      "duration": 4.38
+    },
+    {
+      "text": "So, goal motivation changes is also a tendency\nof the people where you can nudge their mind",
+      "start": 1610.179,
+      "duration": 8.071
+    },
+    {
+      "text": "and promote yourself.",
+      "start": 1618.25,
+      "duration": 1.24
+    },
+    {
+      "text": "So, the nudge as a concept is being used in\nmarket theory, nudge as a concept is being",
+      "start": 1619.49,
+      "duration": 8.33
+    },
+    {
+      "text": "used in health sectors, nudge as a concept\nis being used in educational sectors, financial",
+      "start": 1627.82,
+      "duration": 5.739
+    },
+    {
+      "text": "sectors everywhere.",
+      "start": 1633.559,
+      "duration": 1.701
+    },
+    {
+      "text": "The idea is to influence your decision structure\nwithout taking your options away.",
+      "start": 1635.26,
+      "duration": 7.85
+    },
+    {
+      "text": "So, finally what we understand today that\nsmall and insignificant detail can have major",
+      "start": 1643.11,
+      "duration": 6.91
+    },
+    {
+      "text": "impact in people's behaviour, you can impact\npeople's behaviour not always in a very large",
+      "start": 1650.02,
+      "duration": 5.769
+    },
+    {
+      "text": "way in a very detailed manner and the power\nof these small details come from focusing",
+      "start": 1655.789,
+      "duration": 5.151
+    },
+    {
+      "text": "the attention of the user in a given direction.",
+      "start": 1660.94,
+      "duration": 2.06
+    },
+    {
+      "text": "So, how nudges are to be created?",
+      "start": 1663.0,
+      "duration": 2.69
+    },
+    {
+      "text": "It needs lot of creative ideas; it requires\nlot of innovative thoughts in order to promote",
+      "start": 1665.69,
+      "duration": 5.19
+    },
+    {
+      "text": "such nudge.",
+      "start": 1670.88,
+      "duration": 1.179
+    },
+    {
+      "text": "And during pandemic we have seen how people's\nmind could be nudged towards a given direction.",
+      "start": 1672.059,
+      "duration": 5.5
+    },
+    {
+      "text": "So, that they do not sit close to each other\nwithin 6 feet.",
+      "start": 1677.559,
+      "duration": 3.581
+    },
+    {
+      "text": "So, that they can wear their face mask and\nothers do not get infected in the process.",
+      "start": 1681.14,
+      "duration": 5.11
+    },
+    {
+      "text": "So, whenever people are suggestible, whenever\nyou know people's mindset the nudge can be",
+      "start": 1686.25,
+      "duration": 5.86
+    },
+    {
+      "text": "utilized as a tool in order to actually influence\ntheir decision structure, but only for happiness",
+      "start": 1692.11,
+      "duration": 7.77
+    },
+    {
+      "text": "for towards greater good not for unhappiness.",
+      "start": 1699.88,
+      "duration": 2.96
+    },
+    {
+      "text": "So, there are books available and I would\nstrongly recommend the book by Richard Thaler",
+      "start": 1702.84,
+      "duration": 6.78
+    },
+    {
+      "text": "nudge.",
+      "start": 1709.62,
+      "duration": 1.0
+    },
+    {
+      "text": "If you read that there are several ted talks\nalso available, there are several weblinks",
+      "start": 1710.62,
+      "duration": 4.399
+    },
+    {
+      "text": "also are available.",
+      "start": 1715.019,
+      "duration": 1.461
+    },
+    {
+      "text": "You go through and you will find that it is\nan excellent way of making yourself happy.",
+      "start": 1716.48,
+      "duration": 4.949
+    },
+    {
+      "text": "Thank you.",
+      "start": 1721.429,
+      "duration": 0.621
+    }
+  ]
+}
