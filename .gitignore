@@ -4,3 +4,4 @@ embeddings.npy
 __pycache__/
 data/*.pdf
 .DS_Store
+feedback.jsonl
