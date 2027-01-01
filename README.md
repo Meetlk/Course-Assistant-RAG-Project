@@ -8,8 +8,6 @@ Ask a question about a full university course and get an answer drawn only from 
 <img width="914" height="457" alt="Screenshot 2026-12-28 at 7 09 16 PM" src="https://github.com/user-attachments/assets/b425d106-bbc8-4878-967b-b854e03811b0" />
 
 
-It is built on the NPTEL course *The Science of Happiness and Wellbeing* (IIT Kharagpur): 40 lectures, about 20 hours of video and 654 slides.
-
 ## What it does
 
 - **Answers only from the course.** If the material does not contain the answer, it says "I could not find this in the course material" instead of guessing.
